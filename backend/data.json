@@ -1,0 +1,38 @@
+{
+  "members": [
+    {
+      "id": 1771392473262,
+      "name": "bosco"
+    },
+    {
+      "id": 1771392484219,
+      "name": "aryan"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1771392560074,
+      "description": "Dinner",
+      "amount": 40,
+      "paidBy": 1771392473262,
+      "splitAmong": [
+        1771392473262,
+        1771392484219
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": 1771392560074,
+      "description": "Dinner",
+      "amount": 40,
+      "paidBy": 1771392473262,
+      "splitAmong": [
+        1771392473262,
+        1771392484219
+      ],
+      "action": "added",
+      "timestamp": "2026-02-18T05:29:20.074Z"
+    }
+  ]
+}
